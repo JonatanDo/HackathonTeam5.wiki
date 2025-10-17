@@ -1,1 +1,1 @@
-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
+Madrid Hackathon 2025 The Sign
