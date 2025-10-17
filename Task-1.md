@@ -1,4 +1,5 @@
-`team-05@prod-vm-team-05:~/rag$ curl -u team05:rome-browser-cat-mountain-home -s -H 'Accept-Encoding: identity' \
+```
+team-05@prod-vm-team-05:~/rag$ curl -u team05:rome-browser-cat-mountain-home -s -H 'Accept-Encoding: identity' \
 > "http://localhost/n2yo/track?norad_id=25544&obs_lat=59.33&obs_lng=18.06&obs_alt=0&seconds=60" | jq .
 {
   "ok": true,
@@ -82,4 +83,4 @@ team-05@prod-vm-team-05:~/rag$ curl -s -X POST http://localhost:6333/collections
   "time": 0.000277181
 }
 team-05@prod-vm-team-05:~/rag$ 
-`
+```
