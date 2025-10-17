@@ -82,5 +82,47 @@ team-05@prod-vm-team-05:~/rag$ curl -s -X POST http://localhost:6333/collections
   "status": "ok",
   "time": 0.000277181
 }
-team-05@prod-vm-team-05:~/rag$ 
+
+curl -u team05:rome-browser-cat-mountain-home  -s \
+-H 'Content-Type: application/json' \
+-d '{"query":"Which planets have rings, and how many moons does Saturn have?"}' \
+http://localhost/chat | jq .
+
+team-05@prod-vm-team-05:~/rag$ curl -u team05:rome-browser-cat-mountain-home  -s \
+> -H 'Content-Type: application/json' \
+> -d '{"query":"Which planets have rings, and how many moons does Saturn have?"}' \
+> http://localhost/chat | jq .
+{
+  "answer": "The planets that have rings are Jupiter, Saturn, Uranus, and Neptune. Saturn has 146 moons.",
+  "used": [
+    {
+      "id": "2e596efc-9001-4363-b4f1-dad1311f9ce9",
+      "file": "planets.csv"
+    }
+  ]
+}
+
+curl -u team05:rome-browser-cat-mountain-home -s \
+-H 'Content-Type: application/json' \
+-d '{"query":"Track the ISS from Stockholm for 120 seconds"}' \
+http://localhost/n2yo/nlq | jq .
+
+team-05@prod-vm-team-05:~/rag$ curl -u team05:rome-browser-cat-mountain-home -s \
+> -H 'Content-Type: application/json' \
+> -d '{"query":"Track the ISS from Stockholm for 120 seconds"}' \
+> http://localhost/n2yo/nlq | jq .
+{
+  "ok": true,
+  "id": "1ddf701d-7372-43fe-9a5c-b0f51a6ab0e3",
+  "positions": 120,
+  "parsed": {
+    "norad_id": 25544,
+    "obs_lat": 59.33,
+    "obs_lng": 18.06,
+    "obs_alt": 0,
+    "seconds": 120
+  }
+}
+
 ```
+
