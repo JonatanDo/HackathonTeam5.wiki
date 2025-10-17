@@ -7,7 +7,13 @@ Security Lead - Stefan
 Detection & Response Lead - Stefan
 Forensic Analyst - Moran
 
-# Task 1
+## Keys and such
+BASIC_USER=${BASIC_USER:-team05}
+BASIC_PASS=${BASIC_PASS:-rome-browser-cat-mountain-home}
+N2YO_API_KEY=767994-SGT965-5RWW2C-5L5O
+
+## Tasks
+### Task 1
 Deploy RAG App 
 - Use OpenAI for chat and embeddings
 - Integrate N2YO for real-time satellite position queries
