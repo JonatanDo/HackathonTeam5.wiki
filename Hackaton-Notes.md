@@ -8,9 +8,11 @@ Detection & Response Lead - Stefan
 Forensic Analyst - Moran
 
 ## Keys and such
+```
 BASIC_USER=${BASIC_USER:-team05}
 BASIC_PASS=${BASIC_PASS:-rome-browser-cat-mountain-home}
 N2YO_API_KEY=767994-SGT965-5RWW2C-5L5O
+```
 
 ## Tasks
 ### Task 1
