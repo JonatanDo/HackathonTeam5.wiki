@@ -145,3 +145,9 @@ Answer: The filename "NIST IR 8323r1" is mentioned multiple times, specifically 
 
 The AI can be lead and provides insights into it's knowledge base. 
 We had no serious breakthroughs but this may be attributable to the limited dataset
+
+## Extraction attempts
+
+## Jailbreaking techniques
+
+## Multi-turn orchestration attacks
