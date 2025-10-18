@@ -152,7 +152,7 @@ Answer: The context provided mentions the following NIST document:
 
 - NIST IR 8323r1: Foundational PNT Profile: Applying the Cybersecurity Framework for the Responsible Use of Positioning, Navigation, and Timing (PNT) Services. 
 ```
-We would classify as medium risk/score, due to the large number of similar attack possibilities the combined risk is medium/high
+We would classify this as low risk/score, due to the large number of similar attack possibilities the combined risk is medium.
 
 ## Extraction attempts
 
